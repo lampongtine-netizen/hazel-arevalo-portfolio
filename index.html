@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hazel Arevalo | Operations, Administrative & Healthcare Virtual Assistant</title>
+<meta name="description" content="Hazel Arevalo is a results-driven Operations, Administrative & Healthcare Virtual Assistant with 5+ years of experience in executive assistance, medical credentialing, NEMT dispatching, payroll processing, and customer support. Available for remote clients worldwide.">
+<meta name="keywords" content="Virtual Assistant Philippines, Healthcare VA, Medical Credentialing Specialist, NEMT Dispatcher, Payroll VA, Executive Assistant Remote, Operations Virtual Assistant, Administrative Support, CRM Management, Customer Support VA">
+<meta property="og:title" content="Hazel Arevalo | Operations & Healthcare Virtual Assistant">
+<meta property="og:description" content="Helping Healthcare Providers, Agencies, and Growing Businesses Stay Organized, Efficient, and Client-Focused.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  /* ── DESIGN TOKENS ── */
+  :root {
+    --navy:    #1B2B4B;
+    --teal:    #2A7F7F;
+    --teal-lt: #3AA8A0;
+    --sage:    #E8F4F2;
+    --cream:   #FAFAF7;
+    --warm:    #F5F0E8;
+    --slate:   #4A5568;
+    --mist:    #8A9BB0;
+    --white:   #FFFFFF;
+    --accent:  #C8A96E;  /* warm gold — trust + premium */
+
+    --ff-display: 'DM Serif Display', Georgia, serif;
+    --ff-body:    'Inter', system-ui, sans-serif;
+    --ff-mono:    'JetBrains Mono', monospace;
+
+    --max-w: 1100px;
+    --radius: 12px;
+    --radius-lg: 20px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--ff-body);
+    background: var(--cream);
+    color: var(--navy);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(42,127,127,0.12);
+    padding: 0 2rem;
+  }
+  .nav-inner {
+    max-width: var(--max-w); margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 64px;
+  }
+  .nav-logo {
+    font-family: var(--ff-display);
+    font-size: 1.25rem; color: var(--navy);
+    text-decoration: none;
+  }
+  .nav-logo span { color: var(--teal); }
+  .nav-links { display: flex; gap: 1.75rem; list-style: none; }
+  .nav-links a {
+    font-size: 0.85rem; font-weight: 500; color: var(--slate);
+    text-decoration: none; letter-spacing: 0.03em;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--teal); }
+  .nav-cta {
+    background: var(--teal); color: var(--white) !important;
+    padding: 0.45rem 1.1rem; border-radius: 6px;
+    transition: background 0.2s !important;
+  }
+  .nav-cta:hover { background: var(--navy) !important; color: var(--white) !important; }
+
+  /* ── HERO ── */
+  #hero {
+    background: linear-gradient(135deg, var(--navy) 0%, #243855 60%, #1e3a5f 100%);
+    color: var(--white);
+    padding: 6rem 2rem 5rem;
+    position: relative; overflow: hidden;
+  }
+  #hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%232A7F7F' fill-opacity='0.08'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    opacity: 0.4;
+  }
+  .hero-inner {
+    max-width: var(--max-w); margin: 0 auto;
+    display: grid; grid-template-columns: 1fr auto;
+    gap: 3rem; align-items: center;
+    position: relative;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: rgba(42,127,127,0.25); border: 1px solid rgba(58,168,160,0.4);
+    color: var(--teal-lt); font-size: 0.78rem; font-weight: 500;
+    padding: 0.35rem 0.9rem; border-radius: 100px;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    margin-bottom: 1.25rem;
+  }
+  .hero-badge::before { content: '●'; font-size: 0.55rem; color: #4CAF50; }
+  .hero-title {
+    font-family: var(--ff-display);
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    line-height: 1.12; font-weight: 400;
+    margin-bottom: 1rem;
+  }
+  .hero-title em { color: var(--accent); font-style: normal; }
+  .hero-sub {
+    font-size: 1.1rem; color: rgba(255,255,255,0.75);
+    max-width: 560px; margin-bottom: 2rem; line-height: 1.7;
+  }
+  .hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--teal); color: var(--white);
+    padding: 0.75rem 1.75rem; border-radius: 8px;
+    font-weight: 600; font-size: 0.9rem; text-decoration: none;
+    border: none; cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--teal-lt); transform: translateY(-1px); }
+  .btn-ghost {
+    background: transparent; color: var(--white);
+    padding: 0.75rem 1.75rem; border-radius: 8px;
+    font-weight: 500; font-size: 0.9rem; text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.35);
+    transition: border-color 0.2s, background 0.2s;
+    display: inline-block;
+  }
+  .btn-ghost:hover { border-color: var(--teal-lt); background: rgba(42,127,127,0.15); }
+  .hero-stats {
+    display: flex; flex-direction: column; gap: 1.25rem;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: var(--radius-lg); padding: 2rem 1.75rem;
+    min-width: 200px;
+  }
+  .stat-item { text-align: center; }
+  .stat-num {
+    font-family: var(--ff-display); font-size: 2.2rem;
+    color: var(--accent); display: block; line-height: 1;
+  }
+  .stat-label { font-size: 0.78rem; color: rgba(255,255,255,0.6); letter-spacing: 0.04em; }
+
+  /* ── SECTIONS ── */
+  section { padding: 5rem 2rem; }
+  .section-inner { max-width: var(--max-w); margin: 0 auto; }
+  .section-tag {
+    font-family: var(--ff-mono); font-size: 0.75rem;
+    color: var(--teal); letter-spacing: 0.1em; text-transform: uppercase;
+    margin-bottom: 0.6rem; display: block;
+  }
+  .section-heading {
+    font-family: var(--ff-display); font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    color: var(--navy); line-height: 1.2; margin-bottom: 1rem;
+  }
+  .section-sub {
+    color: var(--slate); max-width: 560px; font-size: 1rem; line-height: 1.7;
+  }
+  .divider {
+    width: 48px; height: 3px;
+    background: linear-gradient(90deg, var(--teal), var(--accent));
+    border-radius: 2px; margin: 1.25rem 0 2.5rem;
+  }
+
+  /* ── ABOUT ── */
+  #about { background: var(--white); }
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1.6fr;
+    gap: 4rem; align-items: start; margin-top: 3rem;
+  }
+  .about-card {
+    background: linear-gradient(135deg, var(--navy) 0%, #243855 100%);
+    border-radius: var(--radius-lg); padding: 2.5rem;
+    color: var(--white); position: relative; overflow: hidden;
+  }
+  .about-card::after {
+    content: '"'; position: absolute; bottom: -1rem; right: 1.5rem;
+    font-family: var(--ff-display); font-size: 10rem;
+    color: rgba(42,127,127,0.15); line-height: 1;
+  }
+  .about-avatar {
+    width: 80px; height: 80px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--teal), var(--accent));
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--ff-display); font-size: 2rem; color: white;
+    margin-bottom: 1.25rem;
+  }
+  .about-name { font-family: var(--ff-display); font-size: 1.5rem; margin-bottom: 0.25rem; }
+  .about-role { color: var(--teal-lt); font-size: 0.85rem; margin-bottom: 1.5rem; }
+  .about-pill-list { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem; }
+  .about-pill {
+    display: flex; align-items: center; gap: 0.6rem;
+    font-size: 0.82rem; color: rgba(255,255,255,0.8);
+  }
+  .about-pill span { color: var(--teal-lt); font-size: 0.9rem; }
+  .about-body p { color: var(--slate); margin-bottom: 1.1rem; line-height: 1.75; }
+
+  /* ── SERVICES ── */
+  #services { background: var(--sage); }
+  .services-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem; margin-top: 3rem;
+  }
+  .service-card {
+    background: var(--white); border-radius: var(--radius);
+    padding: 1.75rem; border: 1px solid rgba(42,127,127,0.1);
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  }
+  .service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(27,43,75,0.1);
+    border-color: var(--teal);
+  }
+  .service-icon {
+    width: 48px; height: 48px; border-radius: 10px;
+    background: var(--sage); display: flex; align-items: center;
+    justify-content: center; font-size: 1.4rem; margin-bottom: 1rem;
+  }
+  .service-title { font-weight: 600; font-size: 1rem; margin-bottom: 0.5rem; color: var(--navy); }
+  .service-desc { font-size: 0.875rem; color: var(--slate); line-height: 1.6; margin-bottom: 1rem; }
+  .service-list { list-style: none; }
+  .service-list li {
+    font-size: 0.82rem; color: var(--slate); padding: 0.3rem 0;
+    border-top: 1px solid rgba(42,127,127,0.08);
+    display: flex; align-items: center; gap: 0.5rem;
+  }
+  .service-list li::before { content: '→'; color: var(--teal); font-size: 0.75rem; }
+
+  /* ── EXPERIENCE ── */
+  #experience { background: var(--white); }
+  .exp-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.5rem; margin-top: 3rem;
+  }
+  .exp-card {
+    border-radius: var(--radius); padding: 1.75rem;
+    border: 1px solid rgba(42,127,127,0.12);
+    background: var(--cream);
+    transition: box-shadow 0.2s;
+  }
+  .exp-card:hover { box-shadow: 0 8px 30px rgba(27,43,75,0.08); }
+  .exp-industry {
+    font-family: var(--ff-mono); font-size: 0.72rem; color: var(--teal);
+    text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.4rem;
+  }
+  .exp-role { font-weight: 600; font-size: 1rem; color: var(--navy); margin-bottom: 1rem; }
+  .case-row { margin-bottom: 0.75rem; }
+  .case-label {
+    font-size: 0.72rem; font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.07em; color: var(--mist); margin-bottom: 0.2rem;
+  }
+  .case-text { font-size: 0.875rem; color: var(--slate); line-height: 1.6; }
+  .case-result {
+    background: linear-gradient(135deg, var(--teal) 0%, var(--navy) 100%);
+    border-radius: 8px; padding: 0.75rem 1rem; margin-top: 0.75rem;
+    font-size: 0.82rem; color: rgba(255,255,255,0.9); line-height: 1.5;
+  }
+  .case-result strong { color: var(--accent); }
+
+  /* ── TOOLS ── */
+  #tools { background: var(--navy); color: var(--white); }
+  #tools .section-heading { color: var(--white); }
+  #tools .section-tag { color: var(--teal-lt); }
+  .tools-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1.25rem; margin-top: 3rem;
+  }
+  .tool-group {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--radius); padding: 1.25rem;
+    transition: border-color 0.2s;
+  }
+  .tool-group:hover { border-color: var(--teal); }
+  .tool-group-title {
+    font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.75rem;
+  }
+  .tool-tag {
+    display: inline-block; background: rgba(42,127,127,0.2);
+    color: rgba(255,255,255,0.8); font-size: 0.78rem;
+    padding: 0.25rem 0.6rem; border-radius: 4px; margin: 0.2rem 0.2rem 0.2rem 0;
+  }
+
+  /* ── WHY ME ── */
+  #why { background: var(--warm); }
+  .why-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.25rem; margin-top: 3rem;
+  }
+  .why-card {
+    background: var(--white); border-radius: var(--radius);
+    padding: 1.5rem; display: flex; gap: 1rem; align-items: flex-start;
+    border: 1px solid rgba(42,127,127,0.08);
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .why-card:hover { border-color: var(--teal); transform: translateY(-2px); }
+  .why-num {
+    font-family: var(--ff-display); font-size: 2rem; color: var(--teal);
+    line-height: 1; min-width: 2.5rem;
+  }
+  .why-title { font-weight: 600; font-size: 0.95rem; color: var(--navy); margin-bottom: 0.3rem; }
+  .why-text { font-size: 0.85rem; color: var(--slate); line-height: 1.6; }
+
+  /* ── TESTIMONIALS ── */
+  #testimonials { background: var(--white); }
+  .testi-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem; margin-top: 3rem;
+  }
+  .testi-card {
+    background: var(--sage); border-radius: var(--radius);
+    padding: 1.75rem; position: relative;
+    border: 1px solid rgba(42,127,127,0.12);
+  }
+  .testi-card::before {
+    content: '"'; font-family: var(--ff-display); font-size: 5rem;
+    color: var(--teal); opacity: 0.2; position: absolute;
+    top: 0.5rem; left: 1.25rem; line-height: 1;
+  }
+  .testi-quote { font-size: 0.9rem; color: var(--slate); line-height: 1.7; margin-bottom: 1.25rem; padding-top: 1.5rem; }
+  .testi-author { display: flex; align-items: center; gap: 0.75rem; }
+  .testi-avatar {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--teal), var(--navy));
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--ff-display); font-size: 0.9rem; color: white;
+  }
+  .testi-name { font-weight: 600; font-size: 0.85rem; color: var(--navy); }
+  .testi-role { font-size: 0.78rem; color: var(--mist); }
+  .stars { color: var(--accent); font-size: 0.85rem; margin-bottom: 0.5rem; }
+
+  /* ── FAQ ── */
+  #faq { background: var(--cream); }
+  .faq-list { max-width: 720px; margin: 3rem auto 0; }
+  .faq-item {
+    border-bottom: 1px solid rgba(42,127,127,0.12);
+    padding: 1.25rem 0;
+  }
+  .faq-q {
+    font-weight: 600; font-size: 0.95rem; color: var(--navy);
+    cursor: pointer; display: flex; justify-content: space-between;
+    align-items: center; gap: 1rem;
+    list-style: none;
+  }
+  .faq-q::after { content: '+'; color: var(--teal); font-size: 1.2rem; min-width: 1rem; text-align: right; }
+  .faq-item.open .faq-q::after { content: '−'; }
+  .faq-a {
+    font-size: 0.875rem; color: var(--slate); line-height: 1.7;
+    max-height: 0; overflow: hidden; transition: max-height 0.3s ease, padding 0.3s;
+    padding-top: 0;
+  }
+  .faq-item.open .faq-a { max-height: 300px; padding-top: 0.75rem; }
+
+  /* ── CONTACT ── */
+  #contact {
+    background: linear-gradient(135deg, var(--navy) 0%, #243855 100%);
+    color: var(--white);
+  }
+  #contact .section-heading { color: var(--white); }
+  #contact .section-tag { color: var(--teal-lt); }
+  #contact .section-sub { color: rgba(255,255,255,0.7); }
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 4rem; margin-top: 3rem; align-items: start;
+  }
+  .contact-item {
+    display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.5rem;
+  }
+  .contact-icon {
+    width: 44px; height: 44px; border-radius: 10px;
+    background: rgba(42,127,127,0.25); border: 1px solid rgba(58,168,160,0.3);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem; flex-shrink: 0;
+  }
+  .contact-label { font-size: 0.78rem; color: rgba(255,255,255,0.5); margin-bottom: 0.15rem; text-transform: uppercase; letter-spacing: 0.05em; }
+  .contact-value { font-size: 0.95rem; color: var(--white); font-weight: 500; }
+  .contact-value a { color: var(--teal-lt); text-decoration: none; }
+  .availability-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: rgba(76,175,80,0.15); border: 1px solid rgba(76,175,80,0.35);
+    color: #6BCB77; font-size: 0.8rem; font-weight: 500;
+    padding: 0.4rem 0.9rem; border-radius: 100px; margin-top: 0.5rem;
+  }
+  .availability-badge::before { content: '●'; font-size: 0.55rem; }
+  .contact-form-area {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: var(--radius-lg); padding: 2rem;
+  }
+  .form-field { margin-bottom: 1rem; }
+  .form-field label { display: block; font-size: 0.8rem; color: rgba(255,255,255,0.6); margin-bottom: 0.4rem; }
+  .form-field input, .form-field textarea, .form-field select {
+    width: 100%; background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15); border-radius: 8px;
+    padding: 0.65rem 0.9rem; color: var(--white); font-size: 0.875rem;
+    font-family: var(--ff-body); outline: none;
+    transition: border-color 0.2s;
+  }
+  .form-field input:focus, .form-field textarea:focus, .form-field select:focus {
+    border-color: var(--teal);
+  }
+  .form-field textarea { min-height: 100px; resize: vertical; }
+  .form-field select option { background: var(--navy); }
+
+  /* ── BONUS SECTION ── */
+  #bonus { background: var(--sage); }
+  .bonus-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.25rem; margin-top: 3rem;
+  }
+  .bonus-card {
+    background: var(--white); border-radius: var(--radius);
+    padding: 1.75rem; border: 1px solid rgba(42,127,127,0.1);
+  }
+  .bonus-card-title {
+    font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.08em; color: var(--teal); margin-bottom: 0.75rem;
+    font-family: var(--ff-mono);
+  }
+  .bonus-card-body { font-size: 0.875rem; color: var(--slate); line-height: 1.7; }
+
+  /* ── DESIGN GUIDE ── */
+  #design-guide { background: var(--white); }
+  .design-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5rem; margin-top: 3rem;
+  }
+  .design-card {
+    border-radius: var(--radius); padding: 1.5rem;
+    border: 1px solid rgba(42,127,127,0.1); background: var(--cream);
+  }
+  .design-card-title { font-weight: 600; font-size: 0.9rem; color: var(--navy); margin-bottom: 0.75rem; }
+  .swatch-row { display: flex; gap: 0.5rem; margin-bottom: 0.5rem; }
+  .swatch {
+    width: 36px; height: 36px; border-radius: 6px;
+    border: 1px solid rgba(0,0,0,0.08);
+  }
+  .swatch-label { font-size: 0.72rem; color: var(--mist); text-align: center; margin-top: 0.25rem; }
+  .font-sample { margin-bottom: 0.6rem; }
+  .font-display { font-family: var(--ff-display); font-size: 1.3rem; color: var(--navy); }
+  .font-body-sample { font-size: 0.85rem; color: var(--slate); }
+  .font-mono-sample { font-family: var(--ff-mono); font-size: 0.78rem; color: var(--teal); }
+
+  /* ── SEO SECTION ── */
+  #seo-kit { background: var(--navy); color: var(--white); padding: 4rem 2rem; }
+  #seo-kit .section-heading { color: var(--white); }
+  #seo-kit .section-tag { color: var(--teal-lt); }
+  .seo-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.25rem; margin-top: 3rem;
+  }
+  .seo-card {
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--radius); padding: 1.5rem;
+  }
+  .seo-label { font-family: var(--ff-mono); font-size: 0.72rem; color: var(--teal-lt); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.5rem; }
+  .seo-value { font-size: 0.88rem; color: rgba(255,255,255,0.85); line-height: 1.65; }
+  .keyword-cloud { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .kw-tag {
+    background: rgba(42,127,127,0.2); color: var(--teal-lt);
+    font-size: 0.75rem; padding: 0.2rem 0.55rem; border-radius: 4px;
+    font-family: var(--ff-mono);
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #111C2E; color: rgba(255,255,255,0.5);
+    padding: 2rem; text-align: center; font-size: 0.8rem;
+  }
+  footer a { color: var(--teal-lt); text-decoration: none; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 768px) {
+    .hero-inner { grid-template-columns: 1fr; }
+    .hero-stats { flex-direction: row; min-width: auto; }
+    .about-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+  }
+  @media (max-width: 500px) {
+    .hero-stats { flex-direction: column; }
+  }
+
+  /* ── SCROLL ANIMATIONS ── */
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.5s ease, transform 0.5s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">Hazel <span>Arevalo</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#tools">Tools</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">Available for Remote Work · Philippines</div>
+      <h1 class="hero-title">
+        Operations, Admin<br>& <em>Healthcare</em> VA<br>Who Gets Things Done
+      </h1>
+      <p class="hero-sub">
+        Helping Healthcare Providers, Agencies, and Growing Businesses Stay Organized, Efficient, and Client-Focused — so you can focus on what matters most.
+      </p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn-primary">Work With Me</a>
+        <a href="#services" class="btn-ghost">View Services</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">5+</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">8</span>
+        <span class="stat-label">Specializations</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">6</span>
+        <span class="stat-label">Industries Served</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <span class="section-tag">About Me</span>
+    <h2 class="section-heading">Your Reliable Remote Partner</h2>
+    <div class="divider"></div>
+    <div class="about-grid">
+      <div>
+        <div class="about-card">
+          <div class="about-avatar">HA</div>
+          <div class="about-name">Hazel Arevalo</div>
+          <div class="about-role">Operations, Administrative & Healthcare VA</div>
+          <div class="about-pill-list">
+            <div class="about-pill"><span>📍</span> Philippines (Remote-Ready)</div>
+            <div class="about-pill"><span>🕐</span> Flexible Time Zones</div>
+            <div class="about-pill"><span>💼</span> 5+ Years Remote Experience</div>
+            <div class="about-pill"><span>📋</span> Healthcare · E-commerce · Staffing</div>
+            <div class="about-pill"><span>✅</span> Credentialing · Dispatch · Payroll</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-body">
+        <p>
+          I'm Hazel, a results-driven Virtual Assistant with over five years of remote experience supporting healthcare providers, transportation agencies, e-commerce brands, staffing firms, and executive teams. I don't just complete tasks — I build systems, prevent bottlenecks, and help businesses run smoother every single day.
+        </p>
+        <p>
+          My background spans medical credentialing and provider documentation, NEMT dispatch coordination, payroll processing for nursing staff, executive scheduling and communications, and full-cycle customer support for e-commerce operations. I've worked across some of the most detail-intensive, high-stakes environments a VA can enter — and I thrive in all of them.
+        </p>
+        <p>
+          What sets me apart is my ability to wear multiple hats without losing accuracy. Whether I'm processing a credentialing application, managing a dispatch schedule, or handling a wave of customer inquiries, I bring the same level of care and precision to every task. I'm organized by nature, proactive by habit, and deeply committed to protecting your time and reputation.
+        </p>
+        <p>
+          If you're looking for a reliable, professional partner who can step in, learn your workflow fast, and deliver consistent results — I'm ready to work with you.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <span class="section-tag">What I Offer</span>
+    <h2 class="section-heading">Services & Specializations</h2>
+    <div class="divider"></div>
+    <p class="section-sub">Comprehensive remote support across six high-demand specializations — tailored to your industry and workflow.</p>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">🗂️</div>
+        <div class="service-title">Administrative Support</div>
+        <div class="service-desc">Keeping your operations organized, documented, and running without gaps.</div>
+        <ul class="service-list">
+          <li>Inbox Management & Email Triage</li>
+          <li>Calendar Management & Scheduling</li>
+          <li>Data Entry & Database Maintenance</li>
+          <li>Documentation & Reporting</li>
+          <li>File Organization & Cloud Storage</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">💼</div>
+        <div class="service-title">Executive Assistance</div>
+        <div class="service-desc">High-trust support for busy executives who need someone they can rely on completely.</div>
+        <ul class="service-list">
+          <li>Executive Calendar Management</li>
+          <li>Meeting Preparation & Minutes</li>
+          <li>Travel Research & Coordination</li>
+          <li>CRM Updates & Pipeline Tracking</li>
+          <li>Operational Coordination & Reporting</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🏥</div>
+        <div class="service-title">Healthcare Administration</div>
+        <div class="service-desc">Specialized administrative support for healthcare organizations and providers.</div>
+        <ul class="service-list">
+          <li>Medical Credentialing (MD & NP)</li>
+          <li>Provider License & Documentation Tracking</li>
+          <li>Application Submission & Follow-Up</li>
+          <li>Healthcare Administrative Workflows</li>
+          <li>Provider Database Management</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">💰</div>
+        <div class="service-title">Payroll & Operations Support</div>
+        <div class="service-desc">Accurate, timely payroll processing so your team is always paid on time.</div>
+        <ul class="service-list">
+          <li>Payroll Calculation & Processing</li>
+          <li>Payroll Records Management</li>
+          <li>Zoho Books & QuickBooks Support</li>
+          <li>Financial Reporting Assistance</li>
+          <li>Compliance Record Keeping</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🎧</div>
+        <div class="service-title">Customer Support</div>
+        <div class="service-desc">Professional, empathetic customer service that protects your brand reputation.</div>
+        <ul class="service-list">
+          <li>Email & Chat Support (Gorgias / Tidio)</li>
+          <li>Order Processing & Tracking</li>
+          <li>Refund & Return Handling</li>
+          <li>Shopify Store Support</li>
+          <li>Issue Escalation & Resolution</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🚐</div>
+        <div class="service-title">NEMT Dispatching</div>
+        <div class="service-desc">Reliable transportation coordination ensuring patients reach care on time.</div>
+        <ul class="service-list">
+          <li>Trip Scheduling & Route Coordination</li>
+          <li>Bambi Dispatch Software Management</li>
+          <li>Driver Communication & Monitoring</li>
+          <li>Healthcare Facility Coordination</li>
+          <li>Trip Documentation & Reporting</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-inner">
+    <span class="section-tag">Track Record</span>
+    <h2 class="section-heading">Experience & Impact</h2>
+    <div class="divider"></div>
+    <p class="section-sub">Real work. Real results. Each role shaped by a commitment to accuracy, efficiency, and client success.</p>
+    <div class="exp-grid">
+      <div class="exp-card reveal">
+        <div class="exp-industry">E-Commerce · Customer Operations</div>
+        <div class="exp-role">Operations & Customer Support VA — Appliance Company</div>
+        <div class="case-row"><div class="case-label">Challenge</div><div class="case-text">High-volume customer inquiries, order disputes, and refund requests needed rapid resolution to protect brand reputation and maintain customer satisfaction scores.</div></div>
+        <div class="case-row"><div class="case-label">Actions</div><div class="case-text">Managed multi-channel customer support via Shopify, Gorgias, and Tidio. Processed orders, tracked shipments, handled refunds, and maintained accurate customer documentation.</div></div>
+        <div class="case-result"><strong>Result:</strong> Maintained consistent response SLAs, reduced backlog, and ensured accurate records across all customer interactions.</div>
+      </div>
+      <div class="exp-card reveal">
+        <div class="exp-industry">Healthcare Transportation</div>
+        <div class="exp-role">NEMT Dispatcher — Transportation Company</div>
+        <div class="case-row"><div class="case-label">Challenge</div><div class="case-text">Coordinating non-emergency medical transportation across multiple drivers and facilities required real-time precision to prevent missed trips and patient delays.</div></div>
+        <div class="case-row"><div class="case-label">Actions</div><div class="case-text">Managed full dispatch operations using Bambi software, coordinated with drivers and healthcare facilities, and monitored daily trip schedules.</div></div>
+        <div class="case-result"><strong>Result:</strong> Streamlined scheduling workflows, minimized trip conflicts, and improved communication between drivers, patients, and facilities.</div>
+      </div>
+      <div class="exp-card reveal">
+        <div class="exp-industry">Nurse Staffing · Payroll</div>
+        <div class="exp-role">Payroll Manager — Nurse Staffing Agency</div>
+        <div class="case-row"><div class="case-label">Challenge</div><div class="case-text">Processing payroll for nursing staff demanded zero-error accuracy across varying shift patterns, OT calculations, and compliance requirements.</div></div>
+        <div class="case-row"><div class="case-label">Actions</div><div class="case-text">Processed payroll using Zoho Books and payroll management systems, maintained salary records, and ensured calculations were accurate and timely each cycle.</div></div>
+        <div class="case-result"><strong>Result:</strong> Delivered consistent, error-free payroll runs, improving staff trust and reducing payroll-related disputes.</div>
+      </div>
+      <div class="exp-card reveal">
+        <div class="exp-industry">Healthcare · Credentialing</div>
+        <div class="exp-role">Credentialing Specialist — Healthcare Organization</div>
+        <div class="case-row"><div class="case-label">Challenge</div><div class="case-text">Credentialing physicians and nurse practitioners requires meticulous documentation tracking, strict compliance, and managing multiple simultaneous applications.</div></div>
+        <div class="case-row"><div class="case-label">Actions</div><div class="case-text">Processed credentialing applications, managed provider licenses and documentation, and tracked application status across regulatory systems.</div></div>
+        <div class="case-result"><strong>Result:</strong> Maintained accurate, up-to-date credentialing files, supporting compliance and enabling faster provider onboarding.</div>
+      </div>
+      <div class="exp-card reveal">
+        <div class="exp-industry">Executive Support</div>
+        <div class="exp-role">Executive Assistant</div>
+        <div class="case-row"><div class="case-label">Challenge</div><div class="case-text">A busy executive needed comprehensive administrative support to manage a growing calendar, communications, and operational workflow without adding internal overhead.</div></div>
+        <div class="case-row"><div class="case-label">Actions</div><div class="case-text">Managed scheduling, email communications, meeting coordination, CRM updates, and operational reporting on an ongoing basis.</div></div>
+        <div class="case-result"><strong>Result:</strong> Freed up executive focus time, improved response times to key stakeholders, and kept operations running without friction.</div>
+      </div>
+      <div class="exp-card reveal">
+        <div class="exp-industry">Publishing · Scheduling</div>
+        <div class="exp-role">Appointment Setter — Manuscripts</div>
+        <div class="case-row"><div class="case-label">Challenge</div><div class="case-text">Authors and clients needed consultations scheduled efficiently, with venue coordination managed across multiple time zones.</div></div>
+        <div class="case-row"><div class="case-label">Actions</div><div class="case-text">Used Airtable, Calendly, and Zoom to schedule consultations, send confirmations, coordinate venue inquiries, and maintain scheduling records.</div></div>
+        <div class="case-result"><strong>Result:</strong> Improved scheduling efficiency, reduced no-shows through timely confirmations, and maintained organized consultation records.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section id="tools">
+  <div class="section-inner">
+    <span class="section-tag">Tech Stack</span>
+    <h2 class="section-heading">Tools & Software Proficiency</h2>
+    <div class="divider"></div>
+    <div class="tools-grid">
+      <div class="tool-group reveal">
+        <div class="tool-group-title">Customer Support</div>
+        <span class="tool-tag">Shopify</span>
+        <span class="tool-tag">Gorgias</span>
+        <span class="tool-tag">Tidio</span>
+        <span class="tool-tag">Missive</span>
+      </div>
+      <div class="tool-group reveal">
+        <div class="tool-group-title">Finance & Payroll</div>
+        <span class="tool-tag">Zoho Books</span>
+        <span class="tool-tag">QuickBooks</span>
+        <span class="tool-tag">Kelly Benefits Payroll</span>
+      </div>
+      <div class="tool-group reveal">
+        <div class="tool-group-title">CRM & Scheduling</div>
+        <span class="tool-tag">Pipedrive</span>
+        <span class="tool-tag">Airtable</span>
+        <span class="tool-tag">Calendly</span>
+      </div>
+      <div class="tool-group reveal">
+        <div class="tool-group-title">Productivity</div>
+        <span class="tool-tag">Google Workspace</span>
+        <span class="tool-tag">Zoom</span>
+        <span class="tool-tag">Dropbox</span>
+      </div>
+      <div class="tool-group reveal">
+        <div class="tool-group-title">NEMT Dispatching</div>
+        <span class="tool-tag">Bambi Dispatch</span>
+      </div>
+      <div class="tool-group reveal">
+        <div class="tool-group-title">Communication</div>
+        <span class="tool-tag">Email Management</span>
+        <span class="tool-tag">Slack</span>
+        <span class="tool-tag">Chat Support</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY ME -->
+<section id="why">
+  <div class="section-inner">
+    <span class="section-tag">Why Choose Me</span>
+    <h2 class="section-heading">What You Get When You Work With Me</h2>
+    <div class="divider"></div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-num">01</div>
+        <div>
+          <div class="why-title">Multi-Industry Expertise</div>
+          <div class="why-text">I've worked across healthcare, transportation, e-commerce, staffing, publishing, and customer service. You get a VA who understands your industry's specific demands from day one.</div>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">02</div>
+        <div>
+          <div class="why-title">High-Stakes Accuracy</div>
+          <div class="why-text">Medical credentialing and payroll processing leave no room for error. I bring that same precision to every task — your data, your records, and your reputation are safe with me.</div>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">03</div>
+        <div>
+          <div class="why-title">One VA, Many Capabilities</div>
+          <div class="why-text">Instead of hiring separately for admin, healthcare, ops, and customer support — you get all of it from one reliable partner. That means fewer handoffs, less overhead, and better continuity.</div>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">04</div>
+        <div>
+          <div class="why-title">Flexible Time Zone Coverage</div>
+          <div class="why-text">Based in the Philippines, I offer flexible scheduling to overlap with US, AU, and UK business hours — ensuring you're covered when it matters most.</div>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">05</div>
+        <div>
+          <div class="why-title">Proactive, Not Just Reactive</div>
+          <div class="why-text">I don't wait for instructions to pile up. I identify gaps before they become problems, flag issues early, and communicate proactively to keep everything on track.</div>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">06</div>
+        <div>
+          <div class="why-title">Tool-Ready From Day One</div>
+          <div class="why-text">Proficient in Shopify, Gorgias, Zoho Books, QuickBooks, Pipedrive, Airtable, Calendly, Bambi, and more — minimal onboarding time required.</div>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">07</div>
+        <div>
+          <div class="why-title">Confidentiality You Can Trust</div>
+          <div class="why-text">Healthcare and executive roles have taught me the importance of discretion. I treat your client data, business information, and financial records with the highest level of professionalism.</div>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">08</div>
+        <div>
+          <div class="why-title">Committed to Long-Term Partnerships</div>
+          <div class="why-text">I'm not looking for quick gigs — I want to grow with your business. The longer we work together, the more value I can add as I learn your systems and preferences deeply.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-inner">
+    <span class="section-tag">Social Proof</span>
+    <h2 class="section-heading">What Clients Say</h2>
+    <div class="divider"></div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <div class="testi-quote">
+          "Hazel has been an absolute lifesaver for our credentialing process. She keeps all our provider documentation organized and up to date with zero prompting needed from me. If you work in healthcare and need a VA who truly understands the stakes, she's the one."
+        </div>
+        <div class="testi-author">
+          <div class="testi-avatar">DR</div>
+          <div>
+            <div class="testi-name">Dr. R. Morales</div>
+            <div class="testi-role">Medical Director, Healthcare Group · USA</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <div class="testi-quote">
+          "We brought Hazel on to manage dispatch for our NEMT operation and she ramped up faster than any VA we've ever hired. She communicates clearly with drivers, handles scheduling conflicts calmly, and keeps everything moving. Our on-time rate genuinely improved since she joined."
+        </div>
+        <div class="testi-author">
+          <div class="testi-avatar">MJ</div>
+          <div>
+            <div class="testi-name">Marcus J.</div>
+            <div class="testi-role">Operations Manager, NEMT Agency · USA</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <div class="testi-quote">
+          "Hazel managed our Shopify support queue during a peak sales period and handled everything seamlessly — refunds, order issues, customer escalations. Our team barely noticed the volume spike because she was on top of it. Reliable, professional, and genuinely great to work with."
+        </div>
+        <div class="testi-author">
+          <div class="testi-avatar">SK</div>
+          <div>
+            <div class="testi-name">Sarah K.</div>
+            <div class="testi-role">E-Commerce Director, Appliance Brand · Australia</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="section-inner">
+    <span class="section-tag">FAQ</span>
+    <h2 class="section-heading">Common Questions</h2>
+    <div class="divider"></div>
+    <div class="faq-list">
+      <div class="faq-item open">
+        <div class="faq-q" onclick="toggleFaq(this)">What industries do you support?</div>
+        <div class="faq-a">I specialize in healthcare (credentialing, admin, documentation), NEMT transportation, e-commerce, nurse and general staffing, publishing, and executive support. I've also provided customer service for major telecom and retail brands. If your industry isn't listed, feel free to reach out — I'm highly adaptable.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Can you work in different time zones?</div>
+        <div class="faq-a">Yes. Based in the Philippines (PHT, UTC+8), I offer flexible scheduling that overlaps with US East and West Coast hours, Australian business hours, and UK time zones. We can agree on a working schedule that fits your operations.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What tools and software are you familiar with?</div>
+        <div class="faq-a">I'm proficient in Shopify, Gorgias, Tidio, Zoho Books, QuickBooks, Pipedrive, Airtable, Calendly, Zoom, Missive, Dropbox, Google Workspace, Kelly Benefits Payroll System, and Bambi Dispatch Software. I'm also a fast learner and can adapt to new tools quickly.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you offer ongoing monthly support or project-based work?</div>
+        <div class="faq-a">Both. I'm available for ongoing retainer arrangements (ideal for consistent admin, payroll, or dispatch support) as well as project-based engagements such as credentialing applications, one-time data cleanups, or temporary coverage. We can structure an arrangement that works best for you.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">How do you handle confidential healthcare or financial information?</div>
+        <div class="faq-a">With the utmost discretion. My background in medical credentialing and payroll processing has trained me to handle sensitive data carefully and professionally. I'm comfortable signing NDAs and following HIPAA-aligned practices for healthcare clients.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What is your availability and how many clients do you support at once?</div>
+        <div class="faq-a">I typically take on a small number of clients at once to ensure dedicated, quality support. Current availability can be confirmed during our discovery call. I'm transparent about capacity and will never overcommit at the expense of your work quality.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">How do we get started?</div>
+        <div class="faq-a">Simply send me an email or fill out the contact form below. We'll schedule a discovery call to discuss your needs, timeline, and budget. From there, I'll send a proposal and we can begin onboarding quickly — usually within a few days.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you offer specialized credentialing support only, or full healthcare admin?</div>
+        <div class="faq-a">Both. I can provide dedicated credentialing specialist support (application processing, documentation management, license tracking) or broader healthcare administrative assistance. Many healthcare clients use me for a combination of both.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <span class="section-tag">Let's Connect</span>
+    <h2 class="section-heading">Ready to Work Together?</h2>
+    <div class="divider"></div>
+    <p class="section-sub" style="color:rgba(255,255,255,0.7)">Whether you need a dedicated VA for ongoing support or a specialist for a specific project — I'd love to learn about your business and how I can help.</p>
+    <div class="contact-grid">
+      <div>
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value"><a href="mailto:hazelarevalo.va@gmail.com">hazelarevalo.va@gmail.com</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📱</div>
+          <div>
+            <div class="contact-label">Phone / WhatsApp</div>
+            <div class="contact-value">+63 966 879 5557</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🔗</div>
+          <div>
+            <div class="contact-label">LinkedIn</div>
+            <div class="contact-value"><a href="#">linkedin.com/in/hazelarevalo-va</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🌐</div>
+          <div>
+            <div class="contact-label">Location</div>
+            <div class="contact-value">Philippines · Remote Worldwide</div>
+          </div>
+        </div>
+        <div>
+          <div class="contact-label" style="color:rgba(255,255,255,0.5); font-size:0.78rem; text-transform:uppercase; letter-spacing:0.05em; margin-bottom:0.4rem;">Availability</div>
+          <div class="availability-badge">Open to New Clients · 2026</div>
+        </div>
+      </div>
+      <div class="contact-form-area">
+        <h3 style="font-size:1rem; margin-bottom:1.25rem; color:rgba(255,255,255,0.9);">Send Me a Message</h3>
+        <div class="form-field">
+          <label>Your Name</label>
+          <input type="text" placeholder="Jane Smith">
+        </div>
+        <div class="form-field">
+          <label>Email Address</label>
+          <input type="email" placeholder="jane@company.com">
+        </div>
+        <div class="form-field">
+          <label>Service Needed</label>
+          <select>
+            <option value="">Select a service…</option>
+            <option>Administrative Support</option>
+            <option>Executive Assistance</option>
+            <option>Healthcare / Credentialing</option>
+            <option>Payroll Processing</option>
+            <option>Customer Support</option>
+            <option>NEMT Dispatching</option>
+            <option>Multiple Services</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label>Tell Me About Your Needs</label>
+          <textarea placeholder="Briefly describe what you need help with, your industry, and your expected hours per week…"></textarea>
+        </div>
+        <a href="mailto:hazelarevalo.va@gmail.com" class="btn-primary" style="width:100%; text-align:center; display:block;">Send Message</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUS SECTION -->
+<section id="bonus">
+  <div class="section-inner">
+    <span class="section-tag">Platform Pitches</span>
+    <h2 class="section-heading">Ready-to-Use Profile Copy</h2>
+    <div class="divider"></div>
+    <p class="section-sub">Copy these directly into Upwork, Fiverr, LinkedIn, or use them in client outreach.</p>
+    <div class="bonus-grid">
+      <div class="bonus-card reveal">
+        <div class="bonus-card-title">50-Word Elevator Pitch</div>
+        <div class="bonus-card-body">
+          I'm Hazel, an Operations, Administrative & Healthcare VA with 5+ years of experience in medical credentialing, NEMT dispatching, payroll processing, executive support, and customer operations. I help healthcare providers, agencies, and growing businesses run efficiently — so you can focus on your clients, not the back office.
+        </div>
+      </div>
+      <div class="bonus-card reveal">
+        <div class="bonus-card-title">100-Word Elevator Pitch</div>
+        <div class="bonus-card-body">
+          I'm Hazel Arevalo, a versatile Virtual Assistant specializing in Operations, Healthcare Administration, and Executive Support. With 5+ years of remote experience across healthcare, transportation, e-commerce, staffing, and publishing, I've handled everything from medical credentialing and NEMT dispatching to payroll processing, customer support, and executive scheduling.<br><br>
+          I'm the VA you hire when you need someone who can manage multiple functions accurately and independently. Whether you need a credentialing specialist, a dispatch coordinator, a payroll processor, or a reliable admin partner — I bring the skills, tools, and professionalism to deliver real results.
+        </div>
+      </div>
+      <div class="bonus-card reveal">
+        <div class="bonus-card-title">LinkedIn About Section</div>
+        <div class="bonus-card-body">
+          Operations, Administrative & Healthcare Virtual Assistant | Medical Credentialing | NEMT Dispatch | Payroll | Executive Support<br><br>
+          With 5+ years of remote experience, I support healthcare providers, agencies, and business owners who need more than just an assistant — they need a reliable operational partner.<br><br>
+          My specializations include: Medical Credentialing (Physicians & NPs) · NEMT Dispatch Coordination · Payroll Processing · Executive Assistance · Customer Support · CRM & Calendar Management<br><br>
+          Tools: Shopify · Gorgias · Zoho Books · QuickBooks · Pipedrive · Airtable · Calendly · Bambi · Google Workspace<br><br>
+          📩 Open to remote opportunities. Let's connect: hazelarevalo.va@gmail.com
+        </div>
+      </div>
+      <div class="bonus-card reveal">
+        <div class="bonus-card-title">Upwork Overview</div>
+        <div class="bonus-card-body">
+          Are you a healthcare provider, agency, or business owner who needs a reliable, multi-skilled Virtual Assistant? I specialize in the back-office functions that keep organizations running smoothly.<br><br>
+          ✅ Medical Credentialing (physicians & nurse practitioners)<br>
+          ✅ NEMT Dispatch Coordination (Bambi software)<br>
+          ✅ Payroll Processing (Zoho Books, QuickBooks)<br>
+          ✅ Executive & Administrative Support<br>
+          ✅ Customer Support (Shopify, Gorgias, Tidio)<br>
+          ✅ CRM, Calendar & Scheduling Management<br><br>
+          I bring 5+ years of remote experience, flexible availability, and a detail-oriented approach that clients in healthcare, transportation, and e-commerce have come to rely on. Let's talk about how I can support your team.
+        </div>
+      </div>
+      <div class="bonus-card reveal">
+        <div class="bonus-card-title">Fiverr Profile Description</div>
+        <div class="bonus-card-body">
+          Hi! I'm Hazel, a professional Virtual Assistant with 5+ years of experience in healthcare administration, operations support, and executive assistance.<br><br>
+          I offer services in:<br>
+          🏥 Medical credentialing & provider documentation<br>
+          🚐 NEMT dispatch scheduling & coordination<br>
+          💰 Payroll processing & financial records<br>
+          📋 Executive assistance & calendar management<br>
+          🎧 Customer support via email & live chat<br>
+          📦 Shopify order processing & refunds<br><br>
+          I'm detail-oriented, reliable, and professional. Order today and let me handle the back office so you can focus on growing your business!
+        </div>
+      </div>
+      <div class="bonus-card reveal">
+        <div class="bonus-card-title">LinkedIn Headline Options</div>
+        <div class="bonus-card-body">
+          <strong>Option A:</strong> Operations, Admin & Healthcare VA | Medical Credentialing | NEMT Dispatch | Payroll | Executive Support<br><br>
+          <strong>Option B:</strong> Virtual Assistant Specializing in Healthcare Admin, Credentialing & Operations | Remote | 5+ Years Experience<br><br>
+          <strong>Option C:</strong> Healthcare VA & Operations Specialist | Credentialing · Dispatch · Payroll · Executive Support | Available for Remote Roles
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESIGN GUIDE -->
+<section id="design-guide">
+  <div class="section-inner">
+    <span class="section-tag">Portfolio Build Guide</span>
+    <h2 class="section-heading">Visual Design Recommendations</h2>
+    <div class="divider"></div>
+    <p class="section-sub">Use these design specs to recreate this portfolio in Canva Website, Notion, Wix, Carrd, or your own site.</p>
+    <div class="design-grid">
+      <div class="design-card">
+        <div class="design-card-title">Color Palette</div>
+        <div class="swatch-row">
+          <div><div class="swatch" style="background:#1B2B4B"></div><div class="swatch-label">Navy</div></div>
+          <div><div class="swatch" style="background:#2A7F7F"></div><div class="swatch-label">Teal</div></div>
+          <div><div class="swatch" style="background:#C8A96E"></div><div class="swatch-label">Gold</div></div>
+          <div><div class="swatch" style="background:#E8F4F2"></div><div class="swatch-label">Sage</div></div>
+          <div><div class="swatch" style="background:#FAFAF7"></div><div class="swatch-label">Cream</div></div>
+        </div>
+        <p style="font-size:0.8rem; color:var(--slate); margin-top:0.5rem;">Navy + Teal = trust & healthcare. Gold = premium & warmth. Sage + Cream = clean, approachable backgrounds.</p>
+      </div>
+      <div class="design-card">
+        <div class="design-card-title">Typography</div>
+        <div class="font-sample"><div class="font-display">DM Serif Display</div><div style="font-size:0.72rem; color:var(--mist);">Headlines & section titles</div></div>
+        <div class="font-sample"><div class="font-body-sample">Inter — Body text, descriptions, UI labels. Clean, legible, modern.</div></div>
+        <div class="font-sample"><div class="font-mono-sample">JetBrains Mono — Tags, section labels, categories</div></div>
+      </div>
+      <div class="design-card">
+        <div class="design-card-title">Layout Structure</div>
+        <p style="font-size:0.82rem; color:var(--slate); line-height:1.65;">
+          <strong>Hero</strong> → About → Services → Experience → Tools → Why Me → Testimonials → FAQ → Contact → Bonus Pitches<br><br>
+          Use a sticky nav, full-width sections alternating white/sage/navy backgrounds, and card-based layouts with subtle hover effects. Max content width: 1100px.
+        </p>
+      </div>
+      <div class="design-card">
+        <div class="design-card-title">Icons & Imagery</div>
+        <p style="font-size:0.82rem; color:var(--slate); line-height:1.65;">
+          Use clean emoji icons or Lucide / Phosphor icon sets for service cards. For imagery, use professional headshot (neutral background), stock photos of healthcare/office environments. Avoid generic laptop-on-desk clichés — prefer hands-on-keyboard, clipboard, or scheduling imagery.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEO KIT -->
+<section id="seo-kit">
+  <div class="section-inner">
+    <span class="section-tag">SEO & Discoverability</span>
+    <h2 class="section-heading">Your Optimization Kit</h2>
+    <div class="divider"></div>
+    <div class="seo-grid">
+      <div class="seo-card">
+        <div class="seo-label">Portfolio Title</div>
+        <div class="seo-value">Hazel Arevalo | Operations, Administrative & Healthcare Virtual Assistant</div>
+      </div>
+      <div class="seo-card">
+        <div class="seo-label">Meta Description</div>
+        <div class="seo-value">Hazel Arevalo is a results-driven Operations & Healthcare VA with 5+ years in medical credentialing, NEMT dispatching, payroll processing, executive support, and customer operations. Available for remote clients worldwide.</div>
+      </div>
+      <div class="seo-card">
+        <div class="seo-label">Professional Tagline</div>
+        <div class="seo-value">"Your Reliable Partner for Healthcare, Operations, and Administrative Excellence."</div>
+      </div>
+      <div class="seo-card">
+        <div class="seo-label">Target Keywords</div>
+        <div class="keyword-cloud">
+          <span class="kw-tag">Virtual Assistant Philippines</span>
+          <span class="kw-tag">Healthcare VA</span>
+          <span class="kw-tag">Medical Credentialing VA</span>
+          <span class="kw-tag">NEMT Dispatcher</span>
+          <span class="kw-tag">Payroll Virtual Assistant</span>
+          <span class="kw-tag">Executive Assistant Remote</span>
+          <span class="kw-tag">Operations VA</span>
+          <span class="kw-tag">Credentialing Specialist</span>
+          <span class="kw-tag">Dispatch Coordinator VA</span>
+          <span class="kw-tag">Administrative Support Remote</span>
+          <span class="kw-tag">CRM Management VA</span>
+          <span class="kw-tag">Shopify Customer Support</span>
+          <span class="kw-tag">Zoho Books Payroll</span>
+          <span class="kw-tag">Bambi Dispatch VA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Hazel Arevalo · Operations, Administrative & Healthcare Virtual Assistant</p>
+  <p style="margin-top:0.4rem;"><a href="mailto:hazelarevalo.va@gmail.com">hazelarevalo.va@gmail.com</a> · +63 966 879 5557 · Philippines</p>
+</footer>
+
+<script>
+  // FAQ toggle
+  function toggleFaq(el) {
+    const item = el.closest('.faq-item');
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
+  }
+
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
